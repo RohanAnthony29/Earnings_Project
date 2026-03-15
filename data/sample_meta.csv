@@ -1,0 +1,21 @@
+"ticker","company","sector","earnings_date","eps_surprise","rev_surprise","mktcap_bn","n_analysts"
+"AAPL","Apple","Technology",2024-11-01,0.08,0.03,3400,45
+"MSFT","Microsoft","Technology",2024-10-30,0.12,0.05,3100,42
+"GOOGL","Alphabet","Technology",2024-10-29,0.17,0.08,2100,38
+"AMZN","Amazon","Technology",2024-10-31,0.21,0.09,2000,40
+"META","Meta","Technology",2024-10-30,-0.05,-0.02,1400,35
+"NVDA","NVIDIA","Technology",2024-11-20,0.25,0.18,3600,50
+"JPM","JPMorgan","Financials",2024-10-11,0.14,0.06,620,30
+"BAC","Bank of America","Financials",2024-10-15,0.09,0.04,290,28
+"GS","Goldman Sachs","Financials",2024-10-15,0.18,0.07,150,25
+"JNJ","Johnson & Johnson","Healthcare",2024-10-15,-0.03,-0.01,380,22
+"UNH","UnitedHealth","Healthcare",2024-10-15,0.11,0.04,520,26
+"PFE","Pfizer","Healthcare",2024-10-29,-0.08,-0.05,95,20
+"XOM","ExxonMobil","Energy",2024-11-01,0.04,0.02,480,24
+"CVX","Chevron","Energy",2024-11-01,-0.06,-0.03,280,22
+"WMT","Walmart","Consumer",2024-11-19,0.1,0.04,680,28
+"KO","Coca-Cola","Consumer",2024-10-23,0.07,0.03,270,20
+"PG","Procter & Gamble","Consumer",2024-10-18,0.05,0.02,380,22
+"CAT","Caterpillar","Industrials",2024-10-28,-0.04,-0.01,175,18
+"BA","Boeing","Industrials",2024-10-23,-0.15,-0.12,100,16
+"NEE","NextEra Energy","Utilities",2024-10-23,0.06,0.03,140,15

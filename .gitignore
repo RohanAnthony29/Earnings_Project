@@ -1,0 +1,29 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Node
+node_modules/
+package-lock.json
+
+# Raw data files (regenerate with fetch_data.R)
+data/prices_raw.csv
+data/spy_benchmark.csv
+
+# Derived outputs (regenerate with run_all.R)
+data/prices_panel.csv
+data/car_panel.csv
+
+# Keep these tracked
+!data/firm_level.csv
+!data/reg1_coefs.csv
+!data/reg2_coefs.csv
+!data/reg_comparison.csv
+!data/sample_meta.csv
+!memo/research_memo.docx
+
+# OS
+.DS_Store
+Thumbs.db

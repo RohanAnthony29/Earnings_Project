@@ -1,0 +1,6 @@
+"term","estimate","std.error","statistic","p.value","significance"
+"(Intercept)",0.0444,0.044,1.009,0.329,""
+"eps_surprise",0.4411,0.1556,2.834,0.0126,"**"
+"rev_surprise",-0.4472,0.2711,-1.65,0.1198,""
+"log_mktcap",-0.0155,0.0118,-1.317,0.2076,""
+"n_analysts",0.0014,0.0015,0.912,0.3763,""
