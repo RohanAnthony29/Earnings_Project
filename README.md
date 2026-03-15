@@ -1,12 +1,12 @@
 # Corporate Disclosure, Earnings News, and Stock Price Reaction
 
-An event-study analysis of earnings announcement effects on stock prices — **20 large-cap S&P 500 firms, Q3–Q4 2024** — conducted entirely in **R**.
+An event-study analysis of earnings announcement effects on stock prices  **20 large-cap S&P 500 firms, Q3–Q4 2024**  conducted entirely in **R**.
 
----
+
 
 ## Quick Start
 
-### Option A — Real Yahoo Finance data (recommended)
+### Option A : Real Yahoo Finance data (recommended)
 
 ```r
 # 1. Install packages (once)
@@ -20,7 +20,7 @@ source("fetch_data.R")
 source("run_all.R")
 ```
 
-### Option B — No internet (simulated prices)
+### Option B : No internet (simulated prices)
 
 ```r
 # Skip fetch_data.R — pipeline auto-detects missing data
